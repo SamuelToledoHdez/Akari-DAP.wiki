@@ -35,3 +35,5 @@ To run the Akari game application, the project utilizes Maven as a build manager
 4. Double-click on "javafx:run" to initiate the project and run the Akari game.
 
 Feel free to explore the various features and functionalities of the Akari game as you navigate through the user interface. If you encounter any issues or have questions, refer to the documentation or reach out to the development team for assistance. Enjoy playing Akari!
+
+
